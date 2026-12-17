@@ -34,7 +34,7 @@ Postdoc, Chair of Political Sociology and Methods, Universität Greifswald
 
 Welcome to my website. Here you can find information about my publications and current research projects, and download my CV.
 
-<a class="btn btn-outline-dark" href="https://www.dropbox.com/scl/fi/vkutuz9kl2x86zw4n4xpy/CV-LK.pdf?rlkey=0903azyc9aais7kuah7iyin1o&st=f46o0ih3&dl=0>
+<a class="btn btn-outline-dark" href="https://www.dropbox.com/scl/fi/vkutuz9kl2x86zw4n4xpy/CV-LK.pdf?rlkey=0903azyc9aais7kuah7iyin1o&st=f46o0ih3&dl=0">
 Download CV
 </a>
 
