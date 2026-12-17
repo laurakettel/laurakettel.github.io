@@ -5,12 +5,17 @@ project:
 website:
   title: "Laura Kettel"
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
+    background: "#F7F5F2"
+    foreground: "#292725"
+    search: false
 
 format:
   html:
-    theme: yeti
+    theme: default
     css: styles.css
     toc: false
+    mainfont: "DM Sans"
+    fontcolor: "#292725"
+    linkcolor: "#79695D"
+    backgroundcolor: "#FFFFFF"
+    fontsize: 1rem
